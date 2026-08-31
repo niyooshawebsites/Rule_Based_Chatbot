@@ -13,13 +13,11 @@ def chat():
 
     if not user_name:
         print(f"{Fore.RED} Please share your name.")
-        continue
+        chat()
 
     user_name = normalize_input(user_name)
 
-while True:
-    chat()
 
-if __name__ == "__main__":
-    chat()
+    if __name__ == "__main__":
+        chat()
 
