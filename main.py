@@ -1,7 +1,13 @@
 import re, random
 import colorama
 from colorama import Fore
-from data import destinations, jokes
+import json
+
+with open("data.json", "r") as file:
+    data = json.load(file)
+
+destinations = data["destinations"]
+jokes = data["jokes"]
 
 colorama.init(autoreset=True)
 
